@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: mbc-it-helpdesk-bot
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/status
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
